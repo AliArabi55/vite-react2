@@ -244,6 +244,16 @@ export const events = [
   { title: 'Orientation Event', text: 'Welcoming new students to the community.', image: '/images/orientation.jpg' },
   { title: 'Orientation Day', text: 'A full hall of curious new members.', image: '/images/orientation-crowd.jpg' },
   { title: 'AI Startups — Sessions', text: 'Hands-on sessions during the competition.', image: '/images/ai-startups-2.jpg' },
+  { title: 'First Place Award', text: 'Receiving the first place award with the team and faculty.', image: '/images/award-group.jpg' },
+  { title: 'Club Night Meetup', text: 'Microsoft Student Club members together after an evening event.', image: '/images/msc-outdoor.jpg' },
+  { title: 'Workshop Discussions', text: 'Teams presenting and discussing ideas with mentors.', image: '/images/session-talk.jpg' },
+  { title: 'Packed Lecture Hall', text: 'A full hall for one of the club sessions with Sprints and GitHub.', image: '/images/hall-crowd.jpg' },
+  { title: 'Visit to ITI', text: 'Visiting the Information Technology Institute with the team.', image: '/images/iti-visit.jpg' },
+  { title: 'Community Gathering', text: 'The whole community in one frame.', image: '/images/msc-gathering.jpg' },
+  { title: 'Certificates Day', text: 'Celebrating participants as they receive their certificates.', image: '/images/certificates.jpg' },
+  { title: 'Research Conference', text: 'Presenting the project to the judges at the conference.', image: '/images/conference-hall.jpg' },
+  { title: 'Demo for the Jury', text: 'Walking professors through a live demo of the system.', image: '/images/conference-audience.jpg' },
+  { title: 'On Stage', text: 'Speaking to students at a university event.', image: '/images/conference-speaker.jpg' },
 ]
 
 export const ctf = {
